@@ -1,0 +1,162 @@
+[
+  {
+    "id": "p01",
+    "name": "Aura X simsiz quloqchin",
+    "description": "Shovqinni o'chiruvchi ANC, 40 soat batareya, yumshoq amortizatorli quloqliklar.",
+    "price": 1290000,
+    "category": "Texnika",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80&auto=format&fit=crop",
+    "stock": 14,
+    "createdAt": "2026-06-10T09:00:00.000Z"
+  },
+  {
+    "id": "p02",
+    "name": "Klassik qo'l soati",
+    "description": "Minimalist siferblat, tabiiy charm tasma, 5 ATM suvga chidamlilik.",
+    "price": 2450000,
+    "category": "Aksessuar",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80&auto=format&fit=crop",
+    "stock": 6,
+    "createdAt": "2026-06-09T10:30:00.000Z"
+  },
+  {
+    "id": "p03",
+    "name": "Blaze krossovka",
+    "description": "Yengil va bardoshli, kundalik yugurish va shahar uchun ideal poyabzal.",
+    "price": 980000,
+    "category": "Kiyim",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80&auto=format&fit=crop",
+    "stock": 22,
+    "createdAt": "2026-06-08T14:00:00.000Z"
+  },
+  {
+    "id": "p04",
+    "name": "Retro fotoaparat",
+    "description": "Vintage dizayn, zamonaviy matritsa. Har bir kadr — xotira.",
+    "price": 3400000,
+    "category": "Texnika",
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=800&q=80&auto=format&fit=crop",
+    "stock": 4,
+    "createdAt": "2026-06-07T11:00:00.000Z"
+  },
+  {
+    "id": "p05",
+    "name": "Quyosh ko'zoynagi",
+    "description": "UV400 himoya, polarizatsiyalangan linzalar, yengil metall ramka.",
+    "price": 340000,
+    "category": "Aksessuar",
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=800&q=80&auto=format&fit=crop",
+    "stock": 30,
+    "createdAt": "2026-06-06T16:20:00.000Z"
+  },
+  {
+    "id": "p06",
+    "name": "Shahar ryukzagi",
+    "description": "15 dyuym noutbuk bo'limi, suv o'tkazmaydigan mato, qulay yelka tasmalari.",
+    "price": 560000,
+    "category": "Aksessuar",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&q=80&auto=format&fit=crop",
+    "stock": 18,
+    "createdAt": "2026-06-05T09:45:00.000Z"
+  },
+  {
+    "id": "p07",
+    "name": "Loft stol lampasi",
+    "description": "Issiq sariq nur, metall korpus, ish stoli uchun zo'r yorug'lik.",
+    "price": 420000,
+    "category": "Uy-ro'zg'or",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80&auto=format&fit=crop",
+    "stock": 11,
+    "createdAt": "2026-06-04T13:10:00.000Z"
+  },
+  {
+    "id": "p08",
+    "name": "Yumshoq kreslo",
+    "description": "Skandinav uslubi, mustahkam yog'och oyoqlar, mehmonxonangizning bezagi.",
+    "price": 2900000,
+    "category": "Uy-ro'zg'or",
+    "image": "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=800&q=80&auto=format&fit=crop",
+    "stock": 3,
+    "createdAt": "2026-06-03T10:00:00.000Z"
+  },
+  {
+    "id": "p09",
+    "name": "Mexanik klaviatura",
+    "description": "Taktil tugmalar, RGB yoritish, alyuminiy korpus. Yozish zavqqa aylanadi.",
+    "price": 850000,
+    "category": "Texnika",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=800&q=80&auto=format&fit=crop",
+    "stock": 16,
+    "createdAt": "2026-06-02T15:30:00.000Z"
+  },
+  {
+    "id": "p10",
+    "name": "Tulpor oq krossovka",
+    "description": "Klassik oq rang, har qanday kiyimga mos, premium charm yuza.",
+    "price": 1150000,
+    "category": "Kiyim",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80&auto=format&fit=crop",
+    "stock": 9,
+    "createdAt": "2026-06-01T12:00:00.000Z"
+  },
+  {
+    "id": "p11",
+    "name": "Saboh atiri",
+    "description": "Sharqona iliq notalar: amber, sandal va bergamot. 50 ml.",
+    "price": 780000,
+    "category": "Aksessuar",
+    "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?w=800&q=80&auto=format&fit=crop",
+    "stock": 13,
+    "createdAt": "2026-05-30T09:15:00.000Z"
+  },
+  {
+    "id": "p12",
+    "name": "Monstera o'simligi",
+    "description": "Uyga jon kiritadigan yashil do'st, parvarishi oson, sopol tuvak bilan.",
+    "price": 260000,
+    "category": "Uy-ro'zg'or",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=800&q=80&auto=format&fit=crop",
+    "stock": 7,
+    "createdAt": "2026-05-28T14:40:00.000Z"
+  },
+  {
+    "id": "p13",
+    "name": "Bluetooth kolonka",
+    "description": "Kuchli bass, 12 soat ish vaqti, IPX5 suvdan himoya. Bazm siz bilan.",
+    "price": 690000,
+    "category": "Texnika",
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800&q=80&auto=format&fit=crop",
+    "stock": 20,
+    "createdAt": "2026-05-26T11:25:00.000Z"
+  },
+  {
+    "id": "p14",
+    "name": "Paxta futbolka",
+    "description": "100% organik paxta, nafas oladigan mato, oversize bichim.",
+    "price": 180000,
+    "category": "Kiyim",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80&auto=format&fit=crop",
+    "stock": 40,
+    "createdAt": "2026-05-24T10:50:00.000Z"
+  },
+  {
+    "id": "p15",
+    "name": "Sopol krujka to'plami",
+    "description": "Qo'lda yasalgan 4 ta krujka, har biri o'ziga xos sirlangan naqshda.",
+    "price": 210000,
+    "category": "Uy-ro'zg'or",
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=800&q=80&auto=format&fit=crop",
+    "stock": 25,
+    "createdAt": "2026-05-22T13:35:00.000Z"
+  },
+  {
+    "id": "p16",
+    "name": "Charm hamyon",
+    "description": "Tabiiy charm, 8 ta karta bo'limi, vaqt o'tgani sayin chiroyi ochiladi.",
+    "price": 450000,
+    "category": "Aksessuar",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=800&q=80&auto=format&fit=crop",
+    "stock": 15,
+    "createdAt": "2026-05-20T09:05:00.000Z"
+  }
+]
