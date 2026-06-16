@@ -1,5 +1,15 @@
 export type Category = "Texnika" | "Kiyim" | "Uy-ro'zg'or" | "Aksessuar"
 
+export type Role = "admin" | "user"
+
+export interface User {
+  id: string
+  login: string
+  code: string
+  role: Role
+  createdAt: string
+}
+
 export interface Product {
   id: string
   name: string

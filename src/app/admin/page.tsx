@@ -213,7 +213,7 @@ export default function AdminPage() {
   ]
 
   return (
-    <div className="mx-auto max-w-6xl px-6 py-12">
+    <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
       <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
         <div>
           <div className="text-[11px] font-bold uppercase tracking-[0.3em] text-pine">boshqaruv</div>
@@ -256,6 +256,7 @@ export default function AdminPage() {
                 dataSource={products}
                 columns={productColumns}
                 pagination={{ pageSize: 8 }}
+                scroll={{ x: 720 }}
               />
             ),
           },
@@ -269,6 +270,7 @@ export default function AdminPage() {
                 dataSource={orders}
                 columns={orderColumns}
                 pagination={{ pageSize: 8 }}
+                scroll={{ x: 820 }}
               />
             ),
           },

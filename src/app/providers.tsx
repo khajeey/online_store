@@ -1,6 +1,7 @@
 "use client"
 
 import { App, ConfigProvider } from "antd"
+import AuthProvider from "@/components/AuthProvider"
 
 export default function Providers({ children }: { children: React.ReactNode }) {
   return (
@@ -24,7 +25,9 @@ export default function Providers({ children }: { children: React.ReactNode }) {
         },
       }}
     >
-      <App>{children}</App>
+      <App>
+        <AuthProvider>{children}</AuthProvider>
+      </App>
     </ConfigProvider>
   )
 }

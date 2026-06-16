@@ -134,19 +134,19 @@ export default function Shop({ products }: { products: Product[] }) {
               </button>
             ))}
           </div>
-          <div className="flex gap-3">
+          <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
             <Input
               allowClear
               prefix={<SearchOutlined />}
               placeholder="Qidirish..."
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              style={{ width: 220 }}
+              className="w-full sm:w-56"
             />
             <Select
               value={sort}
               onChange={setSort}
-              style={{ width: 190 }}
+              className="w-full sm:w-48"
               options={[
                 { value: "yangi", label: "Avval yangilari" },
                 { value: "arzon", label: "Narx: arzondan" },
@@ -174,7 +174,7 @@ export default function Shop({ products }: { products: Product[] }) {
         )}
       </section>
 
-      <Modal open={!!selected} onCancel={() => setSelected(null)} footer={null} width={680}>
+      <Modal open={!!selected} onCancel={() => setSelected(null)} footer={null} width="min(680px, 92vw)">
         {selected && (
           <div className="grid gap-6 pt-4 md:grid-cols-2">
             <img

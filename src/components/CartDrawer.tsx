@@ -54,7 +54,8 @@ export default function CartDrawer({ open, onClose }: { open: boolean; onClose: 
       title={<span className="font-display text-xl font-semibold">Savat</span>}
       open={open}
       onClose={onClose}
-      size={430}
+      width="min(430px, 100vw)"
+      styles={{ body: { paddingTop: 16 } }}
     >
       {items.length === 0 ? (
         <Empty description="Savat hozircha bo'sh" />
